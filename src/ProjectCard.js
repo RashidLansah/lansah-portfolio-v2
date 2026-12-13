@@ -1,3 +1,4 @@
+import LinkArrow from './LinkArrow';
 import React from 'react';
 import { Link } from 'react-router-dom';
 
@@ -16,9 +17,7 @@ function ProjectCard({ link, bgColor, dark, logoSrc, name, meta, bullets, childr
         )}
         <span className="pcv2-pill">
           Read case study
-          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-            <path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
-          </svg>
+          <LinkArrow />
         </span>
       </div>
       <div className="pcv2-meta">

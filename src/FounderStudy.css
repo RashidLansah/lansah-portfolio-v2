@@ -33,3 +33,9 @@
 .founder-story p {font-size:clamp(16px,1.3vw,19px);line-height:1.7}
 .founder-story header, .founder-story nav {position:static;width:auto;background:transparent}
 @media(max-width:420px){.founder-card span{font-size:11px}.founder-card strong{font-size:22px}}
+.founder-card span, .founder-story :is(header,aside,nav) a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.founder-card span svg, .founder-story a svg { flex: none; }

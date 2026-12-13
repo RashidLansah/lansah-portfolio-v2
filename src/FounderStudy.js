@@ -1,3 +1,4 @@
+import LinkArrow from './LinkArrow';
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import './FounderStudy.css';
@@ -32,7 +33,7 @@ const projects = {
 export function FounderCard({ id }) {
   const p = projects[id];
   return <Link className={'founder-card ' + id} to={'/' + id + '-case-study'}>
-    <div><strong>{p.name}</strong><span>Read case study ↗</span></div>
+    <div><strong>{p.name}</strong><span>Read case study<LinkArrow /></span></div>
     <small>Founder &amp; product designer · {id === 'tikiti' ? '2025' : '2026'}–present</small>
     <h3>{id === 'tikiti' ? 'Event discovery, payments and QR check-in' : 'Finding local artisans in Tamale'}</h3>
     <img src={'/images/founder/' + p.image + '.webp'} alt={p.alt} loading="lazy" />
@@ -47,14 +48,14 @@ export default function FounderStudy({ id }) {
     <nav><Link to="/">← Lansah</Link><Link to="/work">All projects</Link></nav>
     <header><div><strong>{p.name} / Founder &amp; product designer</strong>
       <h1>{p.title}</h1><p>{p.intro}</p><small>{p.status}</small>
-      <a href={p.url}>{p.action} ↗</a></div>
+      <a href={p.url}>{p.action}<LinkArrow size={16} /></a></div>
       <img src={'/images/founder/' + p.image + '.webp'} alt={p.alt} /></header>
     {p.sections.map(([label,title,copy],i)=><React.Fragment key={label}>
       <section><strong>0{i+1} / {label}</strong><div><h2>{title}</h2><p>{copy}</p></div></section>
       {i===0 && <div className="founder-gallery">{(ticket ? [['finder','Event finder'],['discover','Featured events'],['clay','Event details']] : [['artisan','Carpenter'],['cleaner','Cleaner'],['electrician','Electrician']]).map(([name,alt])=><img key={name} loading="lazy" src={'/images/founder/'+name+'.webp'} alt={alt}/>)}</div>}
     </React.Fragment>)}
-    {ticket ? <aside><div><strong>Product film · 32 seconds</strong><h2>1,600+ app downloads</h2><p>See the journey from discovery to a ticket on your phone.</p><a href="https://apps.apple.com/app/id6751210748">View on the App Store ↗</a></div><video aria-label="Tikiti app walkthrough" controls playsInline preload="none" poster="/images/founder/poster.jpg" src="/images/founder/tikiti.mp4"/></aside>
-      : <aside><div><strong>Next steps</strong><h2>What I’m watching in the pilot</h2><p>Can an artisan complete a profile unaided? Can a customer tell when a request is confirmed? I’ll use those observations to revise the flow before opening bookings to the public.</p><a href="https://tumren.com/#waitlist">Join the waitlist ↗</a></div></aside>}
-    <nav><Link to="/work">← All projects</Link><Link to={ticket ? '/tikiti-dashboard-case-study':'/tikiti-case-study'}>{ticket ? 'Tikiti for organisers':'Tikiti'} →</Link></nav>
+    {ticket ? <aside><div><strong>Product film · 32 seconds</strong><h2>1,600+ app downloads</h2><p>See the journey from discovery to a ticket on your phone.</p><a href="https://apps.apple.com/app/id6751210748">View on the App Store<LinkArrow size={16} /></a></div><video aria-label="Tikiti app walkthrough" controls playsInline preload="none" poster="/images/founder/poster.jpg" src="/images/founder/tikiti.mp4"/></aside>
+      : <aside><div><strong>Next steps</strong><h2>What I’m watching in the pilot</h2><p>Can an artisan complete a profile unaided? Can a customer tell when a request is confirmed? I’ll use those observations to revise the flow before opening bookings to the public.</p><a href="https://tumren.com/#waitlist">Join the waitlist<LinkArrow size={16} /></a></div></aside>}
+    <nav><Link to="/work"><LinkArrow direction="back" size={16} />All projects</Link><Link to={ticket ? '/tikiti-dashboard-case-study':'/tikiti-case-study'}>{ticket ? 'Tikiti for organisers':'Tikiti'}<LinkArrow direction="next" size={16} /></Link></nav>
   </main>;
 }
