@@ -7,7 +7,7 @@ import BorlaPayCaseStudy from './BorlaPayCaseStudy';
 import Receipt2RecipeCaseStudy from './Receipt2RecipeCaseStudy';
 import TumaPayCaseStudy from './TumaPayCaseStudy';
 import ReliefLedgerCaseStudy from './ReliefLedgerCaseStudy';
-import TikitiCaseStudy from './TikitiCaseStudy';
+import FounderStudy from './FounderStudy';
 import TikitiDashboardCaseStudy from './TikitiDashboardCaseStudy';
 import ParleyAICaseStudy from './ParleyAICaseStudy';
 import MrVisaCaseStudy from './MrVisaCaseStudy';
@@ -43,7 +43,8 @@ function App() {
         <Route path="/borlapay-case-study" element={<BorlaPayCaseStudy />} />
         <Route path="/receipt2recipe-case-study" element={<Receipt2RecipeCaseStudy />} />
         <Route path="/reliefledger-case-study" element={<ReliefLedgerCaseStudy />} />
-        <Route path="/tikiti-case-study" element={<TikitiCaseStudy />} />
+        <Route path="/tumren-case-study" element={<FounderStudy id="tumren" />} />
+        <Route path="/tikiti-case-study" element={<FounderStudy id="tikiti" />} />
         <Route path="/tikiti-dashboard-case-study" element={<TikitiDashboardCaseStudy />} />
         <Route path="/parley-case-study" element={<ParleyAICaseStudy />} />
         <Route path="/mrvisa-case-study" element={<MrVisaCaseStudy />} />

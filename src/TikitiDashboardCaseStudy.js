@@ -235,7 +235,7 @@ function TikitiDashboardCaseStudy() {
         >
           <div className="case-meta-pills">
             <span className="case-pill">B2B SaaS</span>
-            <span className="case-pill">2024 to Present</span>
+            <span className="case-pill">2025 to Present</span>
             <span className="case-pill">Events / Productivity</span>
           </div>
           <h1 className="about-headline">
@@ -285,7 +285,7 @@ function TikitiDashboardCaseStudy() {
             <span className="section-label">The Context</span>
             <h2 className="about-section-title">From mobile-only to B2B platform</h2>
             <p className="about-section-text">
-              This B2B SaaS product design case study shows how Tikiti expanded from a consumer event app into a workflow-heavy platform for organizers. After launching Tikiti mobile app and reaching 1.7k downloads, a clear pattern emerged: our power users were not individual attendees. They were <strong>NGOs, companies, and organizations</strong> running events.
+              This B2B SaaS product design case study shows how Tikiti expanded from a consumer event app into a workflow-heavy platform for organizers. After launching Tikiti mobile app and reaching 1,600+ downloads, a clear pattern emerged: our power users were not individual attendees. They were <strong>NGOs, companies, and organizations</strong> running events.
             </p>
             <p className="about-section-text">
               These organizations needed more than a mobile app. They needed a command center to create events, manage attendees, send updates through multiple channels, and generate reports for stakeholders and sponsors.

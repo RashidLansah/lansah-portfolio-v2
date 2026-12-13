@@ -1,8 +1,8 @@
 [
   {
     "path": "/",
-    "title": "Lansah | Senior Product Designer & Builder | AI-Native Products 0→1",
-    "description": "Senior product designer and builder who takes AI, fintech, and B2B SaaS products from 0→1 and beyond — research, design, and production code. Four live products; a $1M ARR platform designed.",
+    "title": "Lansah | Senior Product Designer · AI, fintech and B2B SaaS",
+    "description": "Product design case studies from Jenesys AI and Stimulir, plus Tikiti and Tumren. Open to full-time senior product design roles.",
     "keywords": "Lansah, Abdul-Rashid Lansah, senior product designer, AI-native product design, 0-to-1 product design, Figma, Claude Code, Cursor, fintech product designer, edtech, B2B SaaS, remote product designer",
     "image": "/images/lansah-profile.png",
     "pageType": "ProfilePage",
@@ -105,9 +105,9 @@
   {
     "path": "/tikiti-case-study",
     "title": "Tikiti Case Study | Event Discovery and Ticketing App Design",
-    "description": "How Lansah designed and shipped Tikiti, an event discovery and ticketing app with QR entry, mobile payments, and attendee networking.",
+    "description": "Designing Tikiti for event discovery, mobile payments and QR check-in. See the app film and design decisions behind the attendee journey.",
     "keywords": "event app design, ticketing UX case study, QR check-in product design, Tikiti",
-    "image": "/images/case-studies/tikiti-screen-5.png",
+    "image": "/images/founder/tikiti.png",
     "pageType": "Article",
     "schemaType": "Article"
   },
@@ -203,5 +203,14 @@
     "pageType": "Article",
     "schemaType": "Article",
     "canonicalPath": "/aca-case-study"
+  },
+  {
+    "path": "/tumren-case-study",
+    "title": "Tumren | Designing a local services marketplace in Tamale",
+    "description": "How Lansah designed the customer and artisan journeys for the Tumren pilot in Tamale, Ghana.",
+    "keywords": "Tumren, marketplace design, artisan onboarding, Tamale",
+    "image": "/images/founder/tumren.png",
+    "pageType": "Article",
+    "schemaType": "Article"
   }
 ]

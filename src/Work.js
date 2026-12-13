@@ -1,3 +1,4 @@
+import { FounderCard } from './FounderStudy';
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import Footer from './Footer';
@@ -27,21 +28,32 @@ function Work() {
         <div className="work-container">
           <div className="work-grid">
 
-            {/* Product design case studies */}
-            {[
-              { name: 'Intervia ACA', path: '/aca-case-study', title: 'From Assessment Entry to Useful Results', description: 'Product Engineer. Individual and team assessment journeys, onboarding, organisation setup, invitations, and competency reporting.', image: '/images/case-studies/aca/card-preview.svg' },
-              { name: 'Polliplus', path: '/polliplus-case-study', title: 'Connecting Evidence and Field Operations', description: 'Product Engineer. Research, user journeys, and product design across field reporting, intelligence, and workspace administration.', image: '/images/case-studies/polliplus/silence-board.jpg' },
-              { name: 'Intervia NSAT', path: '/nsat-case-study', title: 'Designing the Newcomer Settlement Journey', description: 'Product Engineer. Research-informed intake, assessment, worker review, and settlement-plan experiences across three platform surfaces.', image: '/images/case-studies/nsat/landing.jpg' },
-            ].map((project) => (
-              <Link to={project.path} className="work-card clickable-card" key={project.path}>
-                <div className="work-card-content">
-                  <div className="work-card-header"><span className="work-card-label">{project.name}</span></div>
-                  <h2 className="work-card-title">{project.title}</h2>
-                  <p className="work-card-description">{project.description}</p>
-                  <div className="work-card-image"><div className="interface-preview"><img src={project.image} alt={`${project.name} product interface`} className="work-interface-image" style={{ objectFit: 'contain', background: '#f5f5f5' }} loading="lazy" /></div></div>
+            {/* Jenesys AI Card */}
+            <Link to="/case-study" className="work-card jenesys-card clickable-card">
+              <div className="work-card-content">
+                <div className="work-card-header">
+                  <span className="work-card-label jenesys-label">
+                    <span className="ai-badge-small">AI</span>
+                    <span>Jenesys</span>
+                  </span>
                 </div>
-              </Link>
-            ))}
+                <h2 className="work-card-title">AI Bookkeeping Platform</h2>
+                <p className="work-card-description">Designed the product experience for an AI bookkeeping platform that achieved $1M ARR and 80% adoption rate.</p>
+
+                <div className="work-card-image">
+                  <div className="interface-preview">
+                    <img src="/images/case-studies/jenesys-dashboard.png" alt="Jenesys AI Dashboard" className="work-interface-image" />
+                    <div className="work-interface-overlay">
+                      <div className="ai-status-badge">
+                        <div className="ai-indicator">AI</div>
+                        <span>Live</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </Link>
+
             {/* Stimulir Card */}
             <Link to="/stimulir-case-study" className="work-card clickable-card" style={{ background: '#0f0f0f', color: '#fff' }}>
               <div className="work-card-content">
@@ -61,6 +73,23 @@ function Work() {
               </div>
             </Link>
 
+            <FounderCard id="tikiti" />
+            <FounderCard id="tumren" />
+            {/* Product design case studies */}
+            {[
+              { name: 'Intervia ACA', path: '/aca-case-study', title: 'From Assessment Entry to Useful Results', description: 'Product Engineer. Individual and team assessment journeys, onboarding, organisation setup, invitations, and competency reporting.', image: '/images/case-studies/aca/card-preview.svg' },
+              { name: 'Polliplus', path: '/polliplus-case-study', title: 'Connecting Evidence and Field Operations', description: 'Product Engineer. Research, user journeys, and product design across field reporting, intelligence, and workspace administration.', image: '/images/case-studies/polliplus/silence-board.jpg' },
+              { name: 'Intervia NSAT', path: '/nsat-case-study', title: 'Designing the Newcomer Settlement Journey', description: 'Product Engineer. Research-informed intake, assessment, worker review, and settlement-plan experiences across three platform surfaces.', image: '/images/case-studies/nsat/landing.jpg' },
+            ].map((project) => (
+              <Link to={project.path} className="work-card clickable-card" key={project.path}>
+                <div className="work-card-content">
+                  <div className="work-card-header"><span className="work-card-label">{project.name}</span></div>
+                  <h2 className="work-card-title">{project.title}</h2>
+                  <p className="work-card-description">{project.description}</p>
+                  <div className="work-card-image"><div className="interface-preview"><img src={project.image} alt={`${project.name} product interface`} className="work-interface-image" style={{ objectFit: 'contain', background: '#f5f5f5' }} loading="lazy" /></div></div>
+                </div>
+              </Link>
+            ))}
             {/* PayChalk Card */}
             <Link to="/paychalk-case-study" className="work-card paychalk-card clickable-card">
               <div className="work-card-content">
@@ -75,32 +104,6 @@ function Work() {
                 <div className="work-card-image">
                   <div className="interface-preview">
                     <img src="/images/case-studies/paychalk-hero.png" alt="PayChalk Dashboard" className="work-interface-image" />
-                  </div>
-                </div>
-              </div>
-            </Link>
-
-            {/* Jenesys AI Card */}
-            <Link to="/case-study" className="work-card jenesys-card clickable-card">
-              <div className="work-card-content">
-                <div className="work-card-header">
-                  <span className="work-card-label jenesys-label">
-                    <span className="ai-badge-small">AI</span>
-                    <span>Jenesys</span>
-                  </span>
-                </div>
-                <h2 className="work-card-title">AI Bookkeeping Platform</h2>
-                <p className="work-card-description">Designed the product experience for an AI bookkeeping platform that achieved $1M ARR and 80% adoption rate.</p>
-                
-                <div className="work-card-image">
-                  <div className="interface-preview">
-                    <img src="/images/case-studies/jenesys-dashboard.png" alt="Jenesys AI Dashboard" className="work-interface-image" />
-                    <div className="work-interface-overlay">
-                      <div className="ai-status-badge">
-                        <div className="ai-indicator">AI</div>
-                        <span>Live</span>
-                      </div>
-                    </div>
                   </div>
                 </div>
               </div>
@@ -153,29 +156,6 @@ function Work() {
                 </div>
               </div>
             </Link>
-
-            {/* Tikiti Card */}
-            <div className="work-card tikiti-card">
-              <div className="work-card-content">
-                <div className="work-card-header">
-                  <span className="work-card-label">Tikiti</span>
-                </div>
-                <h2 className="work-card-title">Event Discovery & Ticketing App</h2>
-                <p className="work-card-description">Designed and shipped an event discovery and ticketing app with 1.7k downloads. QR scanning, mobile payments, real-time analytics.</p>
-                
-                <div className="work-card-image">
-                  <div className="tikiti-preview">
-                    <img src="/images/tikiti-app-preview.svg" alt="Tikiti App Interface" className="tikiti-app-image" />
-                    <div className="tikiti-overlay">
-                      <div className="tikiti-badge">
-                        <span>🎫</span>
-                        <span>Live App</span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
 
             {/* BorlaPay Card */}
             <Link to="/borlapay-case-study" className="work-card borlapay-card clickable-card">

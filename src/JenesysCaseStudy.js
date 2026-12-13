@@ -224,7 +224,7 @@ function JenesysCaseStudy() {
         >
           <div className="case-meta-pills">
             <span className="case-pill">Founding Designer</span>
-            <span className="case-pill">2022 to 2025</span>
+            <span className="case-pill">2023 to 2025</span>
             <span className="case-pill">Fintech / AI</span>
           </div>
           <h1 className="about-headline">

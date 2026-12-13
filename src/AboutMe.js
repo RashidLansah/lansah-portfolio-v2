@@ -249,7 +249,7 @@ function AboutMe() {
             <img src="/images/lansah-profile.png" alt="Lansah" />
           </div>
           <h1 className="about-headline">
-            Hi, I'm Lansah. I've spent seven years learning why products win — researching markets, reading product signals, and shipping the answers myself.
+            I’m Lansah, a senior product designer with seven years in AI, fintech and B2B SaaS.
           </h1>
         </motion.div>
       </section>
@@ -271,10 +271,10 @@ function AboutMe() {
             <CompanyIcon size={72} />
           </motion.div>
           <h2 className="about-section-title">
-            Currently exploring opportunities across AI, education, fintech, consumer, and B2B SaaS
+            Looking for my next full-time design team
           </h2>
           <p className="about-section-text">
-            I use AI-native tools like Claude Code and Cursor to move from product thinking to working product faster. I am most valuable in roles where I can combine product strategy, interface design, systems thinking, and builder energy.
+            I work alongside engineers to prototype ideas, test technical constraints and build front-end components. I also founded <a href="/tikiti-case-study">Tikiti</a> and <a href="/tumren-case-study">Tumren</a>. Running them has taught me how decisions about onboarding and trust affect whether people come back.
           </p>
         </motion.div>
 

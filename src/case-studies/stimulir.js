@@ -1,7 +1,7 @@
 const stimulir = {
   name: 'Stimulir',
   category: 'Console · Website · AI workflows',
-  year: '2025–2026',
+  year: '2026',
   headline: 'Designing how people understand, review, and',
   highlight: 'work with AI',
   summary: 'Product design across the Stimulir console, website, onboarding, and developer experience. As Product Engineer, I shaped the UX flows and carried the interfaces through to implementation.',

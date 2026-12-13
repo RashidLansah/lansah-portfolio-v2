@@ -6,8 +6,7 @@ import { LinkedInIcon, GitHubIcon, MediumIcon, ArrowRightIcon } from './Icons';
 import ProjectCard from './ProjectCard';
 import PayChalkVignette from './PayChalkVignette';
 import JenesysVignette from './JenesysVignette';
-import TikitiVignette from './TikitiVignette';
-import TikitiDashboardVignette from './TikitiDashboardVignette';
+import { FounderCard } from './FounderStudy';
 import KaakaVignette from './KaakaVignette';
 import ChoperlyVignette from './ChoperlyVignette';
 import StudioStrip from './StudioStrip';
@@ -107,7 +106,7 @@ function Portfolio() {
     {
       id: 2,
       title: 'Tikiti',
-      description: 'Designed and shipped an event ticketing app with 1.7k downloads. Event discovery, mobile payments, QR scanning.',
+      description: 'Designed and shipped an event ticketing app with 1,600+ downloads. Event discovery, mobile payments, QR scanning.',
       link: '/tikiti-case-study',
       bgColor: '#c8d9f0',
       image: '/images/case-studies/tikiti-screen-5.png'
@@ -194,7 +193,7 @@ function Portfolio() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
-              For founders and teams shipping AI-native products
+              Lansah · Senior Product Designer
             </motion.div>
 
             <motion.h1
@@ -203,7 +202,7 @@ function Portfolio() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              I find the signal, design the product, and ship it.
+              I design tools for people making complex decisions.
             </motion.h1>
 
             <motion.p
@@ -212,7 +211,7 @@ function Portfolio() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.6 }}
             >
-              I take products from the first research call to the code that ships, then stay to scale what works — across AI, fintech, and B2B SaaS.
+              From matching invoices to reviewing AI decisions, I work with engineers to turn research into interfaces people can understand, question and control.
             </motion.p>
 
             <motion.div
@@ -222,16 +221,16 @@ function Portfolio() {
               transition={{ duration: 0.6, delay: 0.7 }}
             >
               <div className="hero-proof-item">
-                <span className="hero-proof-number">4</span>
-                <span className="hero-proof-label">products live today</span>
+                <span className="hero-proof-number">25+</span>
+                <span className="hero-proof-label">Jenesys user interviews</span>
               </div>
               <div className="hero-proof-item">
                 <span className="hero-proof-number">$1M ARR</span>
-                <span className="hero-proof-label">platform designed</span>
+                <span className="hero-proof-label">at Jenesys AI</span>
               </div>
               <div className="hero-proof-item">
-                <span className="hero-proof-number">1.7k</span>
-                <span className="hero-proof-label">downloads shipped solo</span>
+                <span className="hero-proof-number">1,600+</span>
+                <span className="hero-proof-label">Tikiti downloads</span>
               </div>
               <div className="hero-proof-item">
                 <span className="hero-proof-number">7+ yrs</span>
@@ -252,7 +251,7 @@ function Portfolio() {
                   <path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </a>
-              <span className="hero-cta-note">Free · no commitment · for contracts and projects</span>
+              <span className="hero-cta-note">Open to full-time senior product design roles</span>
             </motion.div>
           </div>
 
@@ -312,20 +311,28 @@ function Portfolio() {
       {/* Two-Column Project Grid */}
       <section className="project-grid-section">
         <div className="project-grid-container">
-          <div className="project-grid-row">
-            <div className="project-card-large">
-              <ProjectCard link="/polliplus-case-study" bgColor="#e4e8e0" name="Polliplus" meta="Product Engineer · 2026" bullets={['Research, journeys, and UX across field reporting and intelligence', 'From evidence and reporting gaps to team follow-up']}>
-                <img src="/images/case-studies/polliplus/silence-board.jpg" alt="Polliplus product interface showing the Silence Board" className="case-study-card-screen" loading="lazy" />
-              </ProjectCard>
-            </div>
-            <div className="project-card-large">
-              <ProjectCard link="/nsat-case-study" bgColor="#dce9e5" name="Intervia NSAT" meta="Product Engineer · 2026" bullets={['Newcomer intake, assessment, and settlement planning', 'Research-led flows across client, worker, and admin experiences']}>
-                <img src="/images/case-studies/nsat/landing.jpg" alt="NSAT newcomer product entry experience" className="case-study-card-screen" loading="lazy" />
-              </ProjectCard>
-            </div>
-          </div>
           {/* Row 1 */}
           <div className="project-grid-row">
+            <motion.div
+              className="project-card-large"
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+              viewport={{ once: true, amount: 0.2 }}
+            >
+              <ProjectCard
+                link={mainProjects[1].link}
+                bgColor={mainProjects[1].bgColor}
+                name="Jenesys"
+                meta="Founding Product Designer · 2023–2025"
+                bullets={[
+                  'Cut reconciliation from 8 hours to 2 per client',
+                  'Reduced manual review of high-confidence matches from 70% to 15%',
+                ]}
+              >
+                <JenesysVignette />
+              </ProjectCard>
+            </motion.div>
             <motion.div
               className="project-card-large"
               initial={{ opacity: 0, y: 30 }}
@@ -338,78 +345,31 @@ function Portfolio() {
                 bgColor={mainProjects[0].bgColor}
                 dark
                 name="Stimulir"
-                meta="Product Engineer · 2025–2026"
+                meta="Founding Product Engineer · 2026"
                 bullets={[
-                  'Console UX, review flows, and the shared design language',
-                  'Website, onboarding, and developer experience',
+                  'Paired AI decisions with evidence and session replay',
+                  'Designed how reviewers approve, reject or ask for context',
                 ]}
               >
                 <img src="/images/case-studies/stimulir/console-traces.png" alt="Stimulir console with traces and an agent proposal" className="case-study-card-screen" loading="lazy" />
               </ProjectCard>
             </motion.div>
-            <motion.div
-              className="project-card-large"
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.2 }}
-              viewport={{ once: true, amount: 0.2 }}
-            >
-              <ProjectCard
-                link={mainProjects[1].link}
-                bgColor={mainProjects[1].bgColor}
-                name="Jenesys"
-                meta="Product designer · 2023–2024"
-                bullets={[
-                  'Reached $1M ARR with 80% feature adoption',
-                  'Designed invoicing, matching, and chaser workflows end to end',
-                ]}
-              >
-                <JenesysVignette />
-              </ProjectCard>
-            </motion.div>
           </div>
-          {/* Row 2 */}
           <div className="project-grid-row">
-            <motion.div
-              className="project-card-large"
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.1 }}
-              viewport={{ once: true, amount: 0.2 }}
-            >
-              <ProjectCard
-                link={mainProjects[2].link}
-                bgColor={mainProjects[2].bgColor}
-                name="Tikiti"
-                meta="Founder & product designer · 2024"
-                bullets={[
-                  '1.7k downloads on iOS and Android',
-                  'Event discovery, mobile payments, and QR check-in',
-                ]}
-              >
-                <TikitiVignette />
+            <div className="project-card-large"><FounderCard id="tikiti" /></div>
+            <div className="project-card-large"><FounderCard id="tumren" /></div>
+          </div>
+          <div className="project-grid-row">
+            <div className="project-card-large">
+              <ProjectCard link="/polliplus-case-study" bgColor="#e4e8e0" name="Polliplus" meta="Product Engineer · 2026" bullets={['Research, journeys, and UX across field reporting and intelligence', 'From evidence and reporting gaps to team follow-up']}>
+                <img src="/images/case-studies/polliplus/silence-board.jpg" alt="Polliplus product interface showing the Silence Board" className="case-study-card-screen" loading="lazy" />
               </ProjectCard>
-            </motion.div>
-            <motion.div
-              className="project-card-large"
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.2 }}
-              viewport={{ once: true, amount: 0.2 }}
-            >
-              <ProjectCard
-                link={mainProjects[3].link}
-                bgColor={mainProjects[3].bgColor}
-                name="Tikiti Dashboard"
-                meta="Founder & product designer · 2024–2025"
-                bullets={[
-                  'Multi-channel messaging and attendee management for organizers',
-                  'AI-generated event reports and analytics',
-                ]}
-              >
-                <TikitiDashboardVignette />
+            </div>
+            <div className="project-card-large">
+              <ProjectCard link="/nsat-case-study" bgColor="#dce9e5" name="Intervia NSAT" meta="Product Engineer · 2026" bullets={['Newcomer intake, assessment, and settlement planning', 'Research-led flows across client, worker, and admin experiences']}>
+                <img src="/images/case-studies/nsat/landing.jpg" alt="NSAT newcomer product entry experience" className="case-study-card-screen" loading="lazy" />
               </ProjectCard>
-            </motion.div>
+            </div>
           </div>
           {/* Row 3 */}
           <div className="project-grid-row">
@@ -472,7 +432,7 @@ function Portfolio() {
                 link="/choperly-case-study"
                 bgColor="#ffe3f9"
                 name="Choperly"
-                meta="Designed & built solo · 2025"
+                meta="Design & development · 2025"
                 bullets={[
                   'WhatsApp bot handles orders, MoMo payments, and rider dispatch',
                   'AI menu onboarding — from signup to live bot in 15 minutes',
