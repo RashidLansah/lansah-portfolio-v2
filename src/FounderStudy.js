@@ -45,7 +45,7 @@ export default function FounderStudy({ id }) {
   const ticket = id === 'tikiti';
   useEffect(() => { window.scrollTo(0, 0); }, [id]);
   return <main className={'founder-story ' + id}>
-    <nav><Link to="/">← Lansah</Link><Link to="/work">All projects</Link></nav>
+    <nav><Link to="/"><LinkArrow direction="back" size={16} />Lansah</Link><Link to="/work">All projects</Link></nav>
     <header><div><strong>{p.name} / Founder &amp; product designer</strong>
       <h1>{p.title}</h1><p>{p.intro}</p><small>{p.status}</small>
       <a href={p.url}>{p.action}<LinkArrow size={16} /></a></div>
